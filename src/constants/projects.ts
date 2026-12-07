@@ -1,5 +1,25 @@
 export const projects = [
 	{
+		title: "Veritas Advocacy",
+		description: {
+			en: "A portfolio blog for juridical content and consulting.",
+			pt: "Um blog portifólio para conteúdo jurídico e consultoria.",
+		},
+		image: "https://i.imgur.com/zBzIRaF.png",
+		tags: [
+			"Wordpress",
+			"Elementor",
+			"Novamira",
+			"Claude Code",
+			"MariaDB",
+			"PHP",
+		],
+		demo_url: "https://advocacy-office.vercel.app/",
+		github_url: "https://github.com/dhouglasbn/ServerlessWP",
+		color: "var(--neon-cyan)",
+		featured: true,
+	},
+	{
 		title: "CodeCraft Summit",
 		description: {
 			en: "A simple event subscriber with user ranking by links sent and AI assistance developed during NLW Connect event.",
@@ -19,7 +39,7 @@ export const projects = [
 		demo_url: "https://nlw-connect-react-js.vercel.app/",
 		github_url: "https://github.com/dhouglasbn/nlwConnect-ReactJS",
 		color: "var(--neon-cyan)",
-		featured: true,
+		featured: false,
 	},
 	{
 		title: "HelpDesk",

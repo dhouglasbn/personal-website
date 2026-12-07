@@ -30,6 +30,8 @@ export function Projects() {
         </motion.div>
 
         {/* Featured Projects */}
+        <div className="flex">
+
         <div className="grid md:grid-cols-2 gap-8 mb-16">
           {projects.filter(p => p.featured).map((project, index) => (
             <motion.div
@@ -113,6 +115,7 @@ export function Projects() {
               </Card>
             </motion.div>
           ))}
+        </div>
         </div>
 
         {/* Other Projects Grid */}
