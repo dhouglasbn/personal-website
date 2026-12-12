@@ -60,7 +60,7 @@ export function Contact() {
         },
         PUBLIC_KEY
       )
-      alert('Email enviado com sucesso!')
+      alert(t('contact.response.message'))
       form.reset()
     } catch (error: EmailJSResponseStatus | unknown | any) {
       alert(`Erro ao enviar email: ${error.text}`)
@@ -221,7 +221,7 @@ export function Contact() {
                   >
                     <div 
                       className="p-3 rounded-lg group-hover:shadow-lg transition-all duration-300"
-                      style={{ backgroundColor: `${info.color}20` }}
+                      style={{ backgroundColor: `color-mix(in oklab, ${info.color} 12.5%, transparent)` }}
                     >
                       <info.icon 
                         className="h-6 w-6 transition-colors"
@@ -253,7 +253,7 @@ export function Contact() {
                     viewport={{ once: true }}
                     whileHover={{ 
                       scale: 1.1,
-                      boxShadow: `0 0 20px ${social.color}40`
+                      boxShadow: `0 0 20px color-mix(in oklab, ${social.color} 25%, transparent)`
                     }}
                     className="p-4 bg-[var(--dark-bg)]/60 rounded-lg border border-gray-700 hover:border-[var(--neon-cyan)]/50 transition-all duration-300 group"
                   >

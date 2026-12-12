@@ -47,6 +47,6 @@ export const socialLinks = [
     icon: Linkedin,
     label: "LinkedIn",
     url: "https://linkedin.com/in/dhouglas-bandeira",
-    color: "var(--neon-pink)",
+    color: "var(--neon-cyan)",
   }
 ];

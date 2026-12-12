@@ -16,6 +16,28 @@ export const projects = [
 		],
 		demo_url: "https://advocacy-office.vercel.app/",
 		github_url: "https://github.com/dhouglasbn/ServerlessWP",
+		color: "var(--neon-pink)",
+		featured: true,
+	},
+	{
+		title: "Mainframe Store",
+		description: {
+			en: "A portfolio ecommerce for computer, hardware, devices and games.",
+			pt: "Um ecommerce portifólio que vende computadores, hardware, dispositivos e jogos.",
+		},
+		image: "https://i.imgur.com/iIRTWom.png",
+		tags: [
+			"Wordpress",
+			"Elementor",
+			"WooCommerce",
+			"OmniSend",
+			"Novamira",
+			"Claude Code",
+			"MariaDB",
+			"PHP",
+		],
+		demo_url: "https://mainframestore.vercel.app/",
+		github_url: "https://github.com/dhouglasbn/mainframe-store",
 		color: "var(--neon-cyan)",
 		featured: true,
 	},
@@ -39,7 +61,7 @@ export const projects = [
 		demo_url: "https://nlw-connect-react-js.vercel.app/",
 		github_url: "https://github.com/dhouglasbn/nlwConnect-ReactJS",
 		color: "var(--neon-cyan)",
-		featured: false,
+		featured: true,
 	},
 	{
 		title: "HelpDesk",
@@ -104,7 +126,7 @@ export const projects = [
 			en: "A notion.so clone that allows users to make ToDo lists and allows teams to organize tasks.",
 			pt: "Um clone do notion.so que permite usuários criarem listas de tarefas e permitem times organizarem suas atividades.",
 		},
-		image: "https://i.ibb.co/GJ6zkCj/task1.png",
+		image: "https://i.imgur.com/wicvwzQ.png",
 		tags: ["ReactJS", "NodeJS", "MongoDB", "TypeScript", "Express"],
 		demo_url:
 			"https://desafio-codex-grupo-3.github.io/desafio-codex-2024-FRONTEND/",
@@ -114,3 +136,5 @@ export const projects = [
 		featured: false,
 	},
 ];
+
+export type Project = (typeof projects)[number];

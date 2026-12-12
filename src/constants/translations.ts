@@ -106,6 +106,15 @@ export const translations: Translations = {
 	"projects.code": { en: "Code", pt: "Código" },
 	"projects.view": { en: "View", pt: "Ver mais" },
 	"projects.more": { en: "More Projects", pt: "Mais Projetos" },
+	"projects.carousel.label": { en: "Featured projects", pt: "Projetos em destaque" },
+	"projects.carousel.previous": { en: "Previous project", pt: "Projeto anterior" },
+	"projects.carousel.next": { en: "Next project", pt: "Próximo projeto" },
+	"projects.carousel.pause": { en: "Pause autoplay", pt: "Pausar troca automática" },
+	"projects.carousel.play": { en: "Resume autoplay", pt: "Retomar troca automática" },
+	"projects.carousel.show": { en: "Show", pt: "Mostrar" },
+	"projects.carousel.goTo": { en: "Go to", pt: "Ir para" },
+	"projects.carousel.choose": { en: "Choose a project", pt: "Escolha um projeto" },
+	"projects.carousel.of": { en: "of", pt: "de" },
 
 	// Contact
 	"contact.title": { en: "Initiate Contact", pt: "Entrar em Contato" },
@@ -149,6 +158,10 @@ export const translations: Translations = {
 	"contact.status.response": {
 		en: "Response time: 24 hours",
 		pt: "Tempo de resposta: 24 horas",
+	},
+	"contact.response.message": {
+		en: "Email sent successfuly!",
+		pt: "Email enviado com sucesso!",
 	},
 
 	// Footer

@@ -129,6 +129,45 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
+/*
+ * NeoMatrix design system tokens (Figma: "NeoMatrix: O Design System Cyberpunk Essencialista").
+ * Each ramp runs 100 (lightest) to 900 (darkest); 500 is the base color.
+ * Used by the featured projects carousel; the rest of the site still uses the --neon-* palette.
+ */
+@theme {
+  --font-montserrat: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+
+  /* Roxo Cibernético (primary) */
+  --color-nm-primary-100: #d4a3ff;
+  --color-nm-primary-200: #c179ff;
+  --color-nm-primary-300: #ae52ff;
+  --color-nm-primary-400: #9c27ff;
+  --color-nm-primary-500: #8a00ff;
+  --color-nm-primary-600: #7300d6;
+  --color-nm-primary-700: #5c00ad;
+  --color-nm-primary-800: #470085;
+  --color-nm-primary-900: #31005c;
+
+  /* Semantic bases */
+  --color-nm-info-500: #00eeff;
+  --color-nm-success-500: #00ff62;
+
+  /* Neutro */
+  --color-nm-neutral-100: #f3f2f7;
+  --color-nm-neutral-200: #dcdce6;
+  --color-nm-neutral-300: #c2c5d6;
+  --color-nm-neutral-400: #abacc8;
+  --color-nm-neutral-600: #797ea4;
+  --color-nm-neutral-700: #646895;
+  --color-nm-neutral-800: #54577a;
+  --color-nm-neutral-900: #424661;
+  --color-nm-surface: #28293b;
+
+  --shadow-nm-glow: 0 0 0 1px rgb(138 0 255 / 0.5), 0 24px 64px rgb(138 0 255 / 0.28);
+  --shadow-nm-card: 0 16px 40px rgb(0 0 0 / 0.5);
+  --ease-nm: cubic-bezier(0.45, 0.05, 0.2, 1);
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
